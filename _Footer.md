@@ -1,1 +1,1 @@
-[![Discord](https://discordapp.com/api/guilds/1375519482017218663/widget.png?style=shield)](https://discord.gg/dw82dD9Bq6)
+[![Discord](https://discordapp.com/api/guilds/1375519482017218663/widget.png?style=shield)](https://discord.gg/dw82dD9Bq6) [![Twitter](https://img.shields.io/badge/follow-@Death1clown-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/Death1clown)

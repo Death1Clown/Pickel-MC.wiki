@@ -1,7 +1,5 @@
 ![minecraft_title](https://github.com/Death1Clown/Pickel-MC/blob/main/.github/assets/small_logo.png)
 
-***
-
 Find the wiki your looking for!
 
 ***
